@@ -1,3 +1,6 @@
+"""This gets the user's age based on their date of birth"""
+
+
 from datetime import date
 import re
 
@@ -13,7 +16,7 @@ def get_dob() -> tuple:
             r'^(0[1-9]|[12][0-9]|[3][01])/(0[1-9]|1[0-2])/([0-2]0[0-2][0-5])$',
             birth_date,
         ):
-            break
+            return None
 
         print("Invalid input, try again")
 
@@ -29,10 +32,10 @@ def age_calculator() -> int:
     This function will return the age
     of the person based on their date of birth
     '''
-    todays_date_USA = str(date.today())
-    todays_date_UK = reversed(todays_date_USA.split('-'))
+    todays_date_usa = str(date.today())
+    todays_date_uk = reversed(todays_date_usa.split('-'))
     todays_day, todays_month, todays_year = (
-        int(num) for num in todays_date_UK)
+        int(num) for num in todays_date_uk)
 
     birth_day, birth_month, birth_year = get_dob()
 

@@ -1,6 +1,8 @@
-def min_max(nums: list) -> list:
-    '''
-    This returns the minimum and maximum of an array of numbers in an array
+"""Defining a function to get the minimum and maximum from a list of nums"""
+
+
+def min_max(nums: list[int]) -> list[int]:
+    '''This returns the minimum and maximum of an array of numbers in an array
     '''
     smallest = nums[0]
     largest = smallest
